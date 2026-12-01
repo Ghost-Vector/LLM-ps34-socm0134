@@ -1,0 +1,15 @@
+# Secrets and environments
+.env
+venv/
+.venv/
+
+# Generated vector database (rebuilt automatically on first run)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Submission build files (not part of the code)
+_submission_tools/
+Submission_Upload/
